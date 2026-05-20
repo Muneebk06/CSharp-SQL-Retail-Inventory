@@ -19,9 +19,10 @@ This system was designed to handle real-world retail workflows, ensuring data in
 * **Database Concepts Utilized:** Stored Procedures, Triggers, Views, Scalar Functions, Primary/Foreign Key Constraints, Relational Joins.
 
 ## 📸 Interface Previews
-*(Upload your screenshots to your repo and link them here)*
-![Dashboard Preview](link_to_dashboard_image)
-![Order Management](link_to_order_image)
+![Dashboard Preview](link_to_dashboard_image)<img width="2453" height="1354" alt="image" src="https://github.com/user-attachments/assets/70d51af4-61d8-4fab-b993-fbea10f6cbb5" />
+
+![Order Management](link_to_order_image)<img width="2402" height="1214" alt="image" src="https://github.com/user-attachments/assets/a746f8fa-ec43-4d50-8e72-10a5366c4839" />
+
 
 ## 🛠️ How to Run Locally
 
